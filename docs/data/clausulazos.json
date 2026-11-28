@@ -1,7 +1,18 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-11-28T17:35:26+00:00",
+  "updated": "2026-11-28T23:43:08+00:00",
   "events": [
+    {
+      "id": "t561091847",
+      "player_id": "59476",
+      "player": "Julián Álvarez",
+      "from_id": "14571056",
+      "from": "Todo Mal",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 20379000,
+      "created": "2026-11-28T21:09:50+00:00"
+    },
     {
       "id": "t560990718",
       "player_id": "65625",
