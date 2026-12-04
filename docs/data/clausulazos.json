@@ -1,7 +1,18 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-03T02:24:34+00:00",
+  "updated": "2026-12-04T04:22:12+00:00",
   "events": [
+    {
+      "id": "t561737344",
+      "player_id": "65625",
+      "player": "Tani Oluwaseyi",
+      "from_id": "14715516",
+      "from": "Florentineza CF",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 3000000,
+      "created": "2026-12-03T14:39:48+00:00"
+    },
     {
       "id": "t561221406",
       "player_id": "59476",
