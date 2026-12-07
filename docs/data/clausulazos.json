@@ -1,7 +1,40 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-07T00:18:03+00:00",
+  "updated": "2026-12-07T13:33:43+00:00",
   "events": [
+    {
+      "id": "t562217759",
+      "player_id": "1713",
+      "player": "Florian Lejeune",
+      "from_id": "15414760",
+      "from": "Juan Carlos al sueloooo",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 11901000,
+      "created": "2026-12-07T11:38:47+00:00"
+    },
+    {
+      "id": "t562214782",
+      "player_id": "59533",
+      "player": "Gerard Martín",
+      "from_id": "14677550",
+      "from": "La niña mala",
+      "to_id": "14571056",
+      "to": "Todo Mal",
+      "price": 18993000,
+      "created": "2026-12-07T10:40:43+00:00"
+    },
+    {
+      "id": "t562213684",
+      "player_id": "65704",
+      "player": "Georges Mikautadze",
+      "from_id": "14571056",
+      "from": "Todo Mal",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 16698000,
+      "created": "2026-12-07T10:22:15+00:00"
+    },
     {
       "id": "t561737344",
       "player_id": "65625",
