@@ -1,7 +1,51 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-08T04:25:50+00:00",
+  "updated": "2026-12-08T18:33:41+00:00",
   "events": [
+    {
+      "id": "t562360183",
+      "player_id": "24789",
+      "player": "Nico Williams",
+      "from_id": "15477566",
+      "from": "Jacacu90",
+      "to_id": "14571056",
+      "to": "Todo Mal",
+      "price": 20644500,
+      "created": "2026-12-08T11:45:30+00:00"
+    },
+    {
+      "id": "t562360128",
+      "player_id": "59371",
+      "player": "Luka Sučić",
+      "from_id": "14715516",
+      "from": "Florentineza CF",
+      "to_id": "14571056",
+      "to": "Todo Mal",
+      "price": 27228000,
+      "created": "2026-12-08T11:44:46+00:00"
+    },
+    {
+      "id": "t562351409",
+      "player_id": "60872",
+      "player": "Rubén Vargas",
+      "from_id": "14689225",
+      "from": "Muñoz",
+      "to_id": "14575379",
+      "to": "Colonques",
+      "price": 4932000,
+      "created": "2026-12-08T09:42:12+00:00"
+    },
+    {
+      "id": "t562343925",
+      "player_id": "59476",
+      "player": "Julián Álvarez",
+      "from_id": "14571056",
+      "from": "Todo Mal",
+      "to_id": "15414760",
+      "to": "Juan Carlos al sueloooo",
+      "price": 45852750,
+      "created": "2026-12-08T07:47:12+00:00"
+    },
     {
       "id": "t562217759",
       "player_id": "1713",
