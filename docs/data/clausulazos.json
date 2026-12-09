@@ -1,7 +1,29 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-09T05:51:07+00:00",
+  "updated": "2026-12-09T21:07:12+00:00",
   "events": [
+    {
+      "id": "t562505616",
+      "player_id": "56632",
+      "player": "Isaac Romero",
+      "from_id": "14571878",
+      "from": "Laporta FC",
+      "to_id": "14689225",
+      "to": "Muñoz",
+      "price": 5349000,
+      "created": "2026-12-09T12:28:24+00:00"
+    },
+    {
+      "id": "t562505603",
+      "player_id": "68259",
+      "player": "Carlos Macia",
+      "from_id": "14572794",
+      "from": "Minabo de Kief",
+      "to_id": "14689225",
+      "to": "Muñoz",
+      "price": 2354859,
+      "created": "2026-12-09T12:28:12+00:00"
+    },
     {
       "id": "t562360183",
       "player_id": "24789",
