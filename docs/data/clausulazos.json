@@ -1,7 +1,18 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-09T21:07:12+00:00",
+  "updated": "2026-12-10T09:43:11+00:00",
   "events": [
+    {
+      "id": "t562615032",
+      "player_id": "432",
+      "player": "José Luis Gayà",
+      "from_id": "15414760",
+      "from": "Juan Carlos al sueloooo",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 2242500,
+      "created": "2026-12-10T06:24:47+00:00"
+    },
     {
       "id": "t562505616",
       "player_id": "56632",
