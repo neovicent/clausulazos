@@ -1,7 +1,51 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-10T09:43:11+00:00",
+  "updated": "2026-12-11T05:54:21+00:00",
   "events": [
+    {
+      "id": "t562683527",
+      "player_id": "68259",
+      "player": "Carlos Macia",
+      "from_id": "14689225",
+      "from": "Muñoz",
+      "to_id": "14572794",
+      "to": "Minabo de Kief",
+      "price": 3532288,
+      "created": "2026-12-10T19:59:49+00:00"
+    },
+    {
+      "id": "t562677916",
+      "player_id": "65476",
+      "player": "Clemens Riedel",
+      "from_id": "15477566",
+      "from": "Jacacu90",
+      "to_id": "14677550",
+      "to": "La niña mala",
+      "price": 1000000,
+      "created": "2026-12-10T19:12:59+00:00"
+    },
+    {
+      "id": "t562677043",
+      "player_id": "71002",
+      "player": "Ramón Enríquez",
+      "from_id": "14571056",
+      "from": "Todo Mal",
+      "to_id": "15414760",
+      "to": "Juan Carlos al sueloooo",
+      "price": 1666666,
+      "created": "2026-12-10T19:00:38+00:00"
+    },
+    {
+      "id": "t562673997",
+      "player_id": "3060",
+      "player": "Mariano Díaz",
+      "from_id": "14677550",
+      "from": "La niña mala",
+      "to_id": "14571878",
+      "to": "Laporta FC",
+      "price": 7846500,
+      "created": "2026-12-10T18:20:06+00:00"
+    },
     {
       "id": "t562615032",
       "player_id": "432",
