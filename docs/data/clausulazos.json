@@ -1,7 +1,18 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-13T21:43:08+00:00",
+  "updated": "2026-12-14T14:13:35+00:00",
   "events": [
+    {
+      "id": "t563155087",
+      "player_id": "49275",
+      "player": "André Almeida",
+      "from_id": "14572794",
+      "from": "Minabo de Kief",
+      "to_id": "14575379",
+      "to": "Colonques",
+      "price": 1021920,
+      "created": "2026-12-14T08:11:19+00:00"
+    },
     {
       "id": "t562683527",
       "player_id": "68259",
