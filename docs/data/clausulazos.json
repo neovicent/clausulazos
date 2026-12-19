@@ -1,7 +1,18 @@
 {
   "league": "Los liguis 2.0",
-  "updated": "2026-12-19T17:10:53+00:00",
+  "updated": "2026-12-19T21:22:39+00:00",
   "events": [
+    {
+      "id": "t563826617",
+      "player_id": "59581",
+      "player": "Luiz Júnior",
+      "from_id": "15414760",
+      "from": "Juan Carlos al sueloooo",
+      "to_id": "14689225",
+      "to": "Muñoz",
+      "price": 1000000,
+      "created": "2026-12-19T20:13:59+00:00"
+    },
     {
       "id": "t563330892",
       "player_id": "49275",
